@@ -1,0 +1,12 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw101-none-only-jku",
+  "algorithms": {
+    "allow": [
+      "none"
+    ]
+  },
+  "keys": {
+    "source": "jku"
+  }
+}

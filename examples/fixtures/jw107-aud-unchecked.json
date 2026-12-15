@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw107-aud-unchecked",
+  "claims": {
+    "requireAud": false
+  }
+}

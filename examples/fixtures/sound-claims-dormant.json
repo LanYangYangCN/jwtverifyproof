@@ -1,0 +1,14 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "sound-claims-dormant",
+  "algorithms": {
+    "allow": []
+  },
+  "claims": {
+    "requireExp": false,
+    "requireNbf": false,
+    "requireAud": false,
+    "requireIss": false,
+    "leewaySec": 86400
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "sound-no-accepting-path",
+  "algorithms": {
+    "allow": [
+      "HS256"
+    ]
+  },
+  "keys": {
+    "type": "public",
+    "binding": "enforced",
+    "source": "trusted"
+  }
+}

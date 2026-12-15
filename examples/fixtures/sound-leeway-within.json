@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "sound-leeway-within",
+  "claims": {
+    "leewaySec": 300
+  }
+}

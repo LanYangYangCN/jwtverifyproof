@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw111-opaque-allow",
+  "algorithms": {
+    "allow": "opaque"
+  }
+}

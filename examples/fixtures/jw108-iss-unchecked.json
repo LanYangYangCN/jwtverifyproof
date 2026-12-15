@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw108-iss-unchecked",
+  "claims": {
+    "requireIss": false
+  }
+}

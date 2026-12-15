@@ -1,0 +1,10 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw101-alg-none-mixed",
+  "algorithms": {
+    "allow": [
+      "RS256",
+      "none"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw105-leeway",
+  "claims": {
+    "leewaySec": 301
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "jwtverifyproof",
+  "version": "0.1.0",
+  "description": "审一份「JWT 验证策略」—— 算法白名单、算法族与密钥类型绑定、密钥来源、exp / nbf / aud / iss 四个声明闸、过期容差：有没有一条具体令牌被验证器接受、却越过了它声称把守的那道闸？结构证明 × 令牌见证两层独立证据，三值结论 sound / bypassable / unproven。零运行时依赖。",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "jwtverifyproof": "bin/jwtverifyproof.mjs"
+  },
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./policy": "./src/policy.mjs",
+    "./engine": "./src/engine.mjs",
+    "./audit": "./src/audit.mjs",
+    "./rules": "./src/rules.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "demo": "node examples/demo.mjs",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "mutate": "node scripts/mutate.mjs",
+    "stress": "node scripts/stress.mjs",
+    "crosscheck": "node scripts/crosscheck.mjs",
+    "gates": "npm test && npm run sync && npm run check:readme && npm run mutate && npm run stress && npm run crosscheck && npm run demo"
+  },
+  "keywords": [
+    "jwt", "jwt-validation", "jwt-verification", "algorithm-confusion", "alg-none",
+    "jwks", "claims-validation", "token", "auth-security", "policy-audit", "witness",
+    "structural-proof", "static-analysis", "zero-dependency"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LanYangYangCN/jwtverifyproof"
+  }
+}

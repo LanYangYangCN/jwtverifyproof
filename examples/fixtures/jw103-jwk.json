@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw103-jwk",
+  "keys": {
+    "source": "jwk"
+  }
+}

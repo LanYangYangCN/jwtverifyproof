@@ -1,0 +1,13 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw102-key-type-confusion",
+  "algorithms": {
+    "allow": [
+      "HS256"
+    ]
+  },
+  "keys": {
+    "type": "public",
+    "binding": "loose"
+  }
+}

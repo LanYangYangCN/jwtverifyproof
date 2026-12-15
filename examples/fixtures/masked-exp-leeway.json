@@ -1,0 +1,8 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "masked-exp-leeway",
+  "claims": {
+    "requireExp": false,
+    "leewaySec": 700
+  }
+}

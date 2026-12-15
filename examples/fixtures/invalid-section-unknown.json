@@ -1,0 +1,10 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "x",
+  "algorithms": {
+    "allow": [
+      "RS256"
+    ],
+    "bogus": true
+  }
+}

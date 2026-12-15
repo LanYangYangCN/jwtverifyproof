@@ -1,0 +1,10 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "sound-empty-allow-jku",
+  "algorithms": {
+    "allow": []
+  },
+  "keys": {
+    "source": "jku"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw103-kid-path",
+  "keys": {
+    "source": "kid-path"
+  }
+}

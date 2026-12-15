@@ -1,0 +1,8 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "claims": {
+    "leewaySec": 600,
+    "requireIss": "opaque"
+  }
+}

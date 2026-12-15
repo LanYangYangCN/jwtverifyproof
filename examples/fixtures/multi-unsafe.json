@@ -1,0 +1,22 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "multi-unsafe",
+  "algorithms": {
+    "allow": [
+      "HS256",
+      "none"
+    ]
+  },
+  "keys": {
+    "type": "public",
+    "binding": "loose",
+    "source": "jku"
+  },
+  "claims": {
+    "requireExp": false,
+    "requireNbf": false,
+    "requireAud": false,
+    "requireIss": false,
+    "leewaySec": 600
+  }
+}

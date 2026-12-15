@@ -1,0 +1,21 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "sound-strict",
+  "algorithms": {
+    "allow": [
+      "RS256"
+    ]
+  },
+  "keys": {
+    "type": "public",
+    "binding": "enforced",
+    "source": "trusted"
+  },
+  "claims": {
+    "requireExp": true,
+    "requireNbf": true,
+    "requireAud": true,
+    "requireIss": true,
+    "leewaySec": 0
+  }
+}

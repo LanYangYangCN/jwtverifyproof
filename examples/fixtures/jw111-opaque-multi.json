@@ -1,0 +1,10 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw111-opaque-multi",
+  "keys": {
+    "source": "opaque"
+  },
+  "claims": {
+    "leewaySec": "opaque"
+  }
+}

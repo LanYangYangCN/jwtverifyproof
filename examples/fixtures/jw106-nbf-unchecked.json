@@ -1,0 +1,7 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "jw106-nbf-unchecked",
+  "claims": {
+    "requireNbf": false
+  }
+}

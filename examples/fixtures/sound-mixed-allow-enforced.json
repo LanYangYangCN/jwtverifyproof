@@ -1,0 +1,14 @@
+{
+  "schema": "jwtverifyproof.policy.v1",
+  "name": "sound-mixed-allow-enforced",
+  "algorithms": {
+    "allow": [
+      "RS256",
+      "HS256"
+    ]
+  },
+  "keys": {
+    "type": "public",
+    "binding": "enforced"
+  }
+}
